@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Cat Tower 1.ma
-//Last modified: Wed, Dec 02, 2026 03:57:09 PM
+//Last modified: Wed, Dec 02, 2026 03:57:59 PM
 //Codeset: 1252
 requires maya "2027";
 requires -nodeType "polyBoolean" "polyBoolean" "1.1";
@@ -11,13 +11,13 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202604221258-70da84b25e";
 fileInfo "osv" "Windows 11 Enterprise v2009 (Build: 26300)";
-fileInfo "UUID" "8ED4BAC5-4939-D9EE-9E7F-D2BC609A366B";
+fileInfo "UUID" "7B1A7870-4F07-811E-64BB-0EA3644DECF1";
 fileInfo "license" "education";
 createNode transform -s -n "persp";
 	rename -uid "6FB58D18-428B-926C-B8B7-9585304BBB26";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -0.64293064270192923 7.5456332181158459 2.854938527666472 ;
-	setAttr ".r" -type "double3" -82.538352729788144 168.20000000000178 0 ;
+	setAttr ".t" -type "double3" -3.2545431489528918 5.149187088717488 -0.083603114665601996 ;
+	setAttr ".r" -type "double3" -31.53835272978165 214.59999999999994 0 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "15797160-4A59-071A-A679-819EDCBE56BB";
 	setAttr -k off ".v" no;
