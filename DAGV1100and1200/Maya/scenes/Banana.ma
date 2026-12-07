@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Banana.ma
-//Last modified: Sun, Dec 06, 2026 07:39:26 PM
+//Last modified: Sun, Dec 06, 2026 07:41:29 PM
 //Codeset: 1252
 requires maya "2027";
 requires "mtoa" "5.6.2";
@@ -11,17 +11,17 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "4E54C9EB-48FE-B5ED-EDA5-D9BC6F7E7C30";
+fileInfo "UUID" "995AB705-49CA-A0E4-713A-31993406794B";
 createNode transform -s -n "persp";
 	rename -uid "997F1F58-4117-5F3B-3F43-3EAFD644A41F";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 10.065092394185269 6.0265160114460539 5.3149699912952784 ;
-	setAttr ".r" -type "double3" -21.938352728920066 60.599999999915028 3.2394890628078588e-15 ;
+	setAttr ".t" -type "double3" 5.6646330118106807 2.2912164641194419 6.1705082509592382 ;
+	setAttr ".r" -type "double3" -11.738352728920614 41.799999999910561 1.0666187385013526e-15 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "0FCA1009-40CF-442A-F173-09BE2EE5DE35";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 12.324976469116883;
+	setAttr ".coi" 8.1523789916107443;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -1186,6 +1186,7 @@ createNode mesh -n "BananaShape" -p "Banana";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+	setAttr ".dr" 1;
 createNode lightLinker -s -n "lightLinker1";
 	rename -uid "91B45F13-4B9F-2482-9173-BEB1C14619A9";
 	setAttr -s 2 ".lnk";
