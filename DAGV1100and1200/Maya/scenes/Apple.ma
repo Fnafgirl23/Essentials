@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Apple.ma
-//Last modified: Sun, Dec 06, 2026 08:40:19 PM
+//Last modified: Sun, Dec 06, 2026 08:42:46 PM
 //Codeset: 1252
 requires maya "2027";
 requires "mtoa" "5.6.2";
@@ -11,17 +11,17 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "7189F62E-4175-8A29-9505-3480FBB46EFE";
+fileInfo "UUID" "125B9368-494A-692E-2870-0F9E572E9FCC";
 createNode transform -s -n "persp";
 	rename -uid "1A89617D-4143-9F99-48BF-94B0E5435C2E";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 9.5667227108428996 6.917973125409735 4.1490095712292909 ;
-	setAttr ".r" -type "double3" 690.26164727465255 68.599999999926411 -1.307518654781061e-14 ;
+	setAttr ".t" -type "double3" -0.17080502320238955 0.72884174856031436 6.4782072787296405 ;
+	setAttr ".r" -type "double3" 719.06164727456803 -1.0000000000744049 1.5532417818050578e-18 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "CFBBABD7-472E-FE5D-2EE6-70B8FB97C0BC";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 11.718658678537613;
+	setAttr ".coi" 6.4742063187868997;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -1739,6 +1739,7 @@ createNode mesh -n "Apple1Shape" -p "Apple1";
 	setAttr ".cvd" -type "dataPolyComponent" Index_Data Vertex 0 ;
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
+	setAttr ".dr" 1;
 createNode lightLinker -s -n "lightLinker1";
 	rename -uid "F0669B17-4D7D-3495-0471-DBB95BE2EB81";
 	setAttr -s 2 ".lnk";
