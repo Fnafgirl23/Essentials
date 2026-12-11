@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Final Room.ma
-//Last modified: Fri, Dec 11, 2026 12:42:25 AM
+//Last modified: Fri, Dec 11, 2026 12:53:32 AM
 //Codeset: 1252
 file -rdi 1 -ns "Desk_w_Drawers1" -rfn "Desk_w_DrawersRN1" -op "v=0;" -typ "mayaAscii"
 		 "C:/GitHub/Essentials/DAGV1100and1200/Maya//scenes/Desk w Drawers.ma";
@@ -55,18 +55,18 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "9A149F34-4255-8B88-8CC7-C5B5C954F9AD";
+fileInfo "UUID" "286F713A-49D9-52BC-8650-B7A639CCB169";
 fileInfo "license" "education";
 createNode transform -s -n "persp";
 	rename -uid "44B60907-4CDE-CC55-223D-23BAAEA7FCEE";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" 3.7929072875589012 11.98127477186979 -5.3959034157707677 ;
-	setAttr ".r" -type "double3" -25.53835273040535 -326.2000000001425 0 ;
+	setAttr ".t" -type "double3" 8.8775610433153656 12.860216523525571 0.80518314672197278 ;
+	setAttr ".r" -type "double3" -19.538352730405734 -332.20000000013874 -8.9888737452388456e-16 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "D73B65DB-4413-7594-B2C5-3DA5771023D8";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999993;
-	setAttr ".coi" 11.021057742726899;
+	setAttr ".coi" 18.762962854525586;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -451,7 +451,7 @@ createNode areaLight -n "Apple1:areaLightShape2" -p "Apple1:areaLight2";
 	setAttr -k off ".v";
 	setAttr ".in" 200;
 createNode fosterParent -n "Desk_w_DrawersRN1fosterParent1";
-	rename -uid "A73B1B5D-4EF4-22F2-4A06-FA84ECB5DA95";
+	rename -uid "6745F571-4003-C88C-DFF1-14BCDC162BFD";
 createNode mesh -n "Desk_w_Drawers1:polySurfaceShape1" -p "Desk_w_DrawersRN1fosterParent1";
 	rename -uid "A0DB5561-47EE-A888-A01F-F292242F4975";
 	setAttr -k off ".v";
@@ -2213,7 +2213,7 @@ createNode mesh -n "Desk_w_Drawers1:polySurfaceShape1" -p "Desk_w_DrawersRN1fost
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dfgi" 102;
 createNode fosterParent -n "Cat_BookshelfRNfosterParent1";
-	rename -uid "2D0AD55D-4339-A096-1302-2BB42E9BFB91";
+	rename -uid "3F133087-4D63-7285-23A0-3385E12D72CA";
 createNode mesh -n "Cat_Bookshelf:polySurfaceShape1" -p "Cat_BookshelfRNfosterParent1";
 	rename -uid "74E06C01-49F0-A3E3-87A6-BFB7D2DAC9D9";
 	setAttr -k off ".v";
@@ -3093,7 +3093,7 @@ createNode mesh -n "Cat_Bookshelf:polySurfaceShape1" -p "Cat_BookshelfRNfosterPa
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dfgi" 104;
 createNode fosterParent -n "Office_ChairRNfosterParent1";
-	rename -uid "142B5C2B-4AC8-67F8-3EB3-FFA212A7DA0F";
+	rename -uid "7D5704F4-4EF1-CC6E-594A-87B11A0CF0AD";
 createNode mesh -n "Office_Chair:polySurfaceShape1" -p "Office_ChairRNfosterParent1";
 	rename -uid "94C57F22-4DA9-3BD0-54FA-E5B522370866";
 	setAttr -k off ".v";
@@ -7245,7 +7245,7 @@ createNode mesh -n "Office_Chair:polySurfaceShape1" -p "Office_ChairRNfosterPare
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dfgi" 106;
 createNode fosterParent -n "MonitorRNfosterParent1";
-	rename -uid "EF7C347F-437A-FDA9-5D50-5DB1145C4553";
+	rename -uid "048552B4-4032-FC32-75F4-C1B01BC38133";
 createNode mesh -n "Monitor:polySurfaceShape1" -p "MonitorRNfosterParent1";
 	rename -uid "1677A921-4B69-2606-1ADB-C1BB3B739994";
 	setAttr -k off ".v";
@@ -7664,7 +7664,7 @@ createNode mesh -n "Monitor:polySurfaceShape1" -p "MonitorRNfosterParent1";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dfgi" 108;
 createNode fosterParent -n "KeyboardRNfosterParent1";
-	rename -uid "83C071E9-4915-C16F-3C9F-E092C43AE212";
+	rename -uid "C944C6D6-419D-6302-7CF9-639C43EF5333";
 createNode mesh -n "Keyboard:polySurfaceShape1" -p "KeyboardRNfosterParent1";
 	rename -uid "EFE85EE8-4140-044D-6B92-D498326C5E79";
 	setAttr -k off ".v";
@@ -9884,7 +9884,7 @@ createNode mesh -n "Keyboard:polySurfaceShape1" -p "KeyboardRNfosterParent1";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dfgi" 110;
 createNode fosterParent -n "MouseRNfosterParent1";
-	rename -uid "67729642-4AC9-71E9-8432-5081D92B6001";
+	rename -uid "E06EDEDD-4147-77EE-8B2C-E598C5A2975A";
 createNode mesh -n "Mouse:polySurfaceShape1" -p "MouseRNfosterParent1";
 	rename -uid "2B850DCF-4CF4-5294-BB7D-14AC21142910";
 	setAttr -k off ".v";
@@ -11540,7 +11540,7 @@ createNode mesh -n "Mouse:polySurfaceShape1" -p "MouseRNfosterParent1";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dfgi" 112;
 createNode fosterParent -n "Desk_LampRNfosterParent1";
-	rename -uid "4F99BAA5-4944-A759-260D-A4AF278192B0";
+	rename -uid "FAB9E7E1-4E56-83DD-4CEF-55A2B5D431B9";
 createNode mesh -n "Desk_Lamp:polySurfaceShape1" -p "Desk_LampRNfosterParent1";
 	rename -uid "DF74CB6D-4F30-DCC9-25D0-16BBE014A5AF";
 	setAttr -k off ".v";
@@ -14056,7 +14056,7 @@ createNode mesh -n "Desk_Lamp:polySurfaceShape1" -p "Desk_LampRNfosterParent1";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dfgi" 114;
 createNode fosterParent -n "AppleRNfosterParent1";
-	rename -uid "D418B79F-4DB0-2D6A-9899-6B956E8E4E5B";
+	rename -uid "144BF258-40F7-B5BB-464D-15A92E9F8F14";
 createNode mesh -n "Apple:polySurfaceShape1" -p "AppleRNfosterParent1";
 	rename -uid "A00E7B0A-42B3-D5A2-0B3C-8C9C3A90117F";
 	setAttr -k off ".v";
@@ -15928,7 +15928,7 @@ createNode mesh -n "Apple:polySurfaceShape1" -p "AppleRNfosterParent1";
 	setAttr ".dfgi" 116;
 	setAttr ".dr" 1;
 createNode fosterParent -n "AppleRN1fosterParent1";
-	rename -uid "910CAECC-45A5-C3C3-E862-C49089D3AD9C";
+	rename -uid "D1CC7138-45B0-D7FA-EAD6-9CA0DF1BD85F";
 createNode mesh -n "Apple1:polySurfaceShape1" -p "AppleRN1fosterParent1";
 	rename -uid "0F2CD528-4A1C-839B-8C9A-17B9700460E1";
 	setAttr -k off ".v";
@@ -17799,7 +17799,7 @@ createNode mesh -n "Apple1:polySurfaceShape1" -p "AppleRN1fosterParent1";
 	setAttr ".dfgi" 118;
 	setAttr ".dr" 1;
 createNode fosterParent -n "BananaRNfosterParent1";
-	rename -uid "E4A6DA9E-41F3-F8A0-6BC1-2A9CCC5475F7";
+	rename -uid "A1FDA746-4360-5C3F-7E97-5AB33BB115FE";
 createNode mesh -n "Banana:polySurfaceShape1" -p "BananaRNfosterParent1";
 	rename -uid "403F8459-47B0-1A76-C9B9-F48C415BCCFD";
 	setAttr -k off ".v";
@@ -19050,7 +19050,7 @@ createNode mesh -n "Banana:polySurfaceShape1" -p "BananaRNfosterParent1";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dr" 1;
 createNode fosterParent -n "Cat_HammockRNfosterParent1";
-	rename -uid "46A0799B-4AE5-B252-202B-1BA13B8863C8";
+	rename -uid "B8E03C86-4942-1EB3-181D-6FB956D06395";
 createNode mesh -n "Cat_Hammock:polySurfaceShape1" -p "Cat_HammockRNfosterParent1";
 	rename -uid "C6853773-4EF4-D044-F7C7-F3BD64804E0A";
 	setAttr -k off ".v";
@@ -19757,7 +19757,7 @@ createNode mesh -n "Cat_Hammock:polySurfaceShape1" -p "Cat_HammockRNfosterParent
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode fosterParent -n "Cat_NetRNfosterParent1";
-	rename -uid "F8AC40A6-43C0-E57B-87A5-4BB5228BF854";
+	rename -uid "5A03523D-4059-2931-B7E9-3EA318FE538D";
 createNode mesh -n "Cat_Net:polySurfaceShape1" -p "Cat_NetRNfosterParent1";
 	rename -uid "8A7EC6D4-439D-C783-C946-33B704F069C3";
 	setAttr -k off ".v";
@@ -21671,7 +21671,7 @@ createNode mesh -n "Cat_Net:polySurfaceShape1" -p "Cat_NetRNfosterParent1";
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 	setAttr ".dfgi" 122;
 createNode fosterParent -n "Cat_Tower_1RN1fosterParent1";
-	rename -uid "C3CE54CE-417B-2F0B-CCDA-BD954DD0A5A0";
+	rename -uid "C00E8E14-48EA-FF39-B06B-53B09CEAFD30";
 createNode transform -n "transform1" -p "Cat_Tower_1RN1fosterParent1";
 	rename -uid "652BA36A-4D34-0636-CF29-33B9D61200F2";
 	setAttr ".v" no;
@@ -23077,20 +23077,20 @@ createNode mesh -n "Cat_Tower_2:polySurfaceShape1" -p "Cat_Tower_1RN1fosterParen
 	setAttr ".pd[0]" -type "dataPolyComponent" Index_Data UV 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "4B15A49A-48FC-B417-78B6-5F967D203976";
-	setAttr -s 23 ".lnk";
-	setAttr -s 23 ".slnk";
+	rename -uid "147753C7-4D89-D15A-2C1F-DF9A7EAD6BE2";
+	setAttr -s 24 ".lnk";
+	setAttr -s 24 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "C71DD1D8-405D-5F7B-DA5F-C0B7E89C4C6E";
+	rename -uid "B31210CC-4986-2DDD-39D6-D4AC68FFDDDB";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "91FAF9AF-4441-AB19-1DEB-F692DEE2A1A4";
+	rename -uid "D0301FEA-48C3-5BD4-FE04-EAA30F5F8063";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "0892F37C-448D-7951-BF52-3383F2E36671";
+	rename -uid "9E01DE61-4FD1-4AE3-F017-DF989D77D55B";
 createNode displayLayer -n "defaultLayer";
 	rename -uid "134E1122-487D-663E-AD97-E69B24E2D0B7";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "E04BE4B9-4D74-E20D-6C5F-3EB896DCBE78";
+	rename -uid "DA9F50B0-4FAA-1FFB-DE06-1CB7703879DF";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "BDE75CB3-4D1E-08BE-699F-15BF49786FD5";
 	setAttr ".g" yes;
@@ -23105,9 +23105,9 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n"
 		+ "            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n"
 		+ "            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1\n            -height 1\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Front View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tmodelPanel -edit -l (localizedPanelLabel(\"Front View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|persp\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n"
-		+ "            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n"
+		+ "            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 1\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n"
 		+ "            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n"
-		+ "            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 860\n            -height 1066\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n"
+		+ "            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 1723\n            -height 1066\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n        modelEditor -e \n            -pluginObjects \"gpuCacheDisplayFilter\" 1 \n            -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n            $editorName;\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\t$panelName = `sceneUIReplacement -getNextPanel \"modelPanel\" (localizedPanelLabel(\"Persp View\")) `;\n\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n"
 		+ "\t\tmodelPanel -edit -l (localizedPanelLabel(\"Persp View\")) -mbv $menusOkayInPanels  $panelName;\n\t\t$editorName = $panelName;\n        modelEditor -e \n            -camera \"|Apple1:camera1\" \n            -useInteractiveMode 0\n            -displayLights \"default\" \n            -displayAppearance \"smoothShaded\" \n            -activeOnly 0\n            -ignorePanZoom 0\n            -wireframeOnShaded 1\n            -headsUpDisplay 1\n            -holdOuts 1\n            -selectionHiliteDisplay 1\n            -useDefaultMaterial 0\n            -bufferMode \"double\" \n            -twoSidedLighting 0\n            -backfaceCulling 0\n            -xray 0\n            -jointXray 0\n            -activeComponentsXray 0\n            -displayTextures 0\n            -smoothWireframe 0\n            -lineWidth 1\n            -textureAnisotropic 0\n            -textureHilight 1\n            -textureSampling 2\n            -textureDisplay \"modulate\" \n            -textureMaxSize 32768\n            -fogging 0\n            -fogSource \"fragment\" \n            -fogMode \"linear\" \n"
 		+ "            -fogStart 0\n            -fogEnd 100\n            -fogDensity 0.1\n            -fogColor 0.5 0.5 0.5 1 \n            -depthOfFieldPreview 1\n            -maxConstantTransparency 1\n            -rendererName \"vp2Renderer\" \n            -objectFilterShowInHUD 1\n            -isFiltered 0\n            -colorResolution 256 256 \n            -bumpResolution 512 512 \n            -textureCompression 0\n            -transparencyAlgorithm \"frontAndBackCull\" \n            -transpInShadows 0\n            -cullingOverride \"none\" \n            -lowQualityLighting 0\n            -maximumNumHardwareLights 1\n            -occlusionCulling 0\n            -shadingModel 0\n            -useBaseRenderer 0\n            -useReducedRenderer 0\n            -smallObjectCulling 0\n            -smallObjectThreshold -1 \n            -interactiveDisableShadows 0\n            -interactiveBackFaceCull 0\n            -sortTransparent 1\n            -controllers 1\n            -nurbsCurves 1\n            -nurbsSurfaces 1\n            -polymeshes 1\n            -subdivSurfaces 1\n"
 		+ "            -planes 1\n            -lights 1\n            -cameras 1\n            -controlVertices 1\n            -hulls 1\n            -grid 1\n            -imagePlane 1\n            -joints 1\n            -ikHandles 1\n            -deformers 1\n            -dynamics 1\n            -particleInstancers 1\n            -fluids 1\n            -hairSystems 1\n            -follicles 1\n            -nCloths 1\n            -nParticles 1\n            -nRigids 1\n            -dynamicConstraints 1\n            -locators 1\n            -manipulators 1\n            -pluginShapes 1\n            -dimensions 1\n            -handles 1\n            -pivots 1\n            -textures 1\n            -strokes 1\n            -motionTrails 1\n            -clipGhosts 1\n            -bluePencil 1\n            -greasePencils 0\n            -excludeObjectPreset \"All\" \n            -shadows 0\n            -captureSequenceNumber -1\n            -width 859\n            -height 1066\n            -sceneRenderFilter 0\n            $editorName;\n        modelEditor -e -viewSelected 0 $editorName;\n"
@@ -23136,13 +23136,10 @@ createNode script -n "uiConfigurationScriptNode";
 		+ "\tif (\"\" != $panelName) {\n\t\t$label = `panel -q -label $panelName`;\n\t\tscriptedPanel -edit -l (localizedPanelLabel(\"Stereo\")) -mbv $menusOkayInPanels  $panelName;\n{ string $editorName = ($panelName+\"Editor\");\n            stereoCameraView -e \n                -camera \"|persp\" \n                -useInteractiveMode 0\n                -displayLights \"default\" \n                -displayAppearance \"wireframe\" \n                -activeOnly 0\n                -ignorePanZoom 0\n                -wireframeOnShaded 0\n                -headsUpDisplay 1\n                -holdOuts 1\n                -selectionHiliteDisplay 1\n                -useDefaultMaterial 0\n                -bufferMode \"double\" \n                -twoSidedLighting 1\n                -backfaceCulling 0\n                -xray 0\n                -jointXray 0\n                -activeComponentsXray 0\n                -displayTextures 0\n                -smoothWireframe 0\n                -lineWidth 1\n                -textureAnisotropic 0\n                -textureHilight 1\n                -textureSampling 2\n"
 		+ "                -textureDisplay \"modulate\" \n                -textureMaxSize 32768\n                -fogging 0\n                -fogSource \"fragment\" \n                -fogMode \"linear\" \n                -fogStart 0\n                -fogEnd 100\n                -fogDensity 0.1\n                -fogColor 0.5 0.5 0.5 1 \n                -depthOfFieldPreview 1\n                -maxConstantTransparency 1\n                -objectFilterShowInHUD 1\n                -isFiltered 0\n                -colorResolution 4 4 \n                -bumpResolution 4 4 \n                -textureCompression 0\n                -transparencyAlgorithm \"frontAndBackCull\" \n                -transpInShadows 0\n                -cullingOverride \"none\" \n                -lowQualityLighting 0\n                -maximumNumHardwareLights 0\n                -occlusionCulling 0\n                -shadingModel 0\n                -useBaseRenderer 0\n                -useReducedRenderer 0\n                -smallObjectCulling 0\n                -smallObjectThreshold -1 \n                -interactiveDisableShadows 0\n"
 		+ "                -interactiveBackFaceCull 0\n                -sortTransparent 1\n                -controllers 1\n                -nurbsCurves 1\n                -nurbsSurfaces 1\n                -polymeshes 1\n                -subdivSurfaces 1\n                -planes 1\n                -lights 1\n                -cameras 1\n                -controlVertices 1\n                -hulls 1\n                -grid 1\n                -imagePlane 1\n                -joints 1\n                -ikHandles 1\n                -deformers 1\n                -dynamics 1\n                -particleInstancers 1\n                -fluids 1\n                -hairSystems 1\n                -follicles 1\n                -nCloths 1\n                -nParticles 1\n                -nRigids 1\n                -dynamicConstraints 1\n                -locators 1\n                -manipulators 1\n                -pluginShapes 1\n                -dimensions 1\n                -handles 1\n                -pivots 1\n                -textures 1\n                -strokes 1\n                -motionTrails 1\n"
-		+ "                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n                $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"vertical2\\\" -ps 1 50 100 -ps 2 50 100 $gMainPane;\"\n"
+		+ "                -clipGhosts 1\n                -bluePencil 1\n                -greasePencils 0\n                -shadows 0\n                -captureSequenceNumber -1\n                -width 0\n                -height 0\n                -sceneRenderFilter 0\n                -displayMode \"centerEye\" \n                -viewColor 0 0 0 1 \n                -useCustomBackground 1\n                $editorName;\n            stereoCameraView -e -viewSelected 0 $editorName;\n            stereoCameraView -e \n                -pluginObjects \"gpuCacheDisplayFilter\" 1 \n                -pluginObjects \"mayaUsdProxyShapeBaseDisplayFilter\" 1 \n                $editorName; };\n\t\tif (!$useSceneConfig) {\n\t\t\tpanel -e -l $label $panelName;\n\t\t}\n\t}\n\n\n\tif ($useSceneConfig) {\n        string $configName = `getPanel -cwl (localizedPanelLabel(\"Current Layout\"))`;\n        if (\"\" != $configName) {\n\t\t\tpanelConfiguration -edit -label (localizedPanelLabel(\"Current Layout\")) \n\t\t\t\t-userCreated false\n\t\t\t\t-defaultImage \"\"\n\t\t\t\t-image \"\"\n\t\t\t\t-sc false\n\t\t\t\t-configString \"global string $gMainPane; paneLayout -e -cn \\\"single\\\" -ps 1 100 100 $gMainPane;\"\n"
 		+ "\t\t\t\t-removeAllPanels\n\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Front View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Front View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|persp\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 860\\n    -height 1066\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Front View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|persp\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 860\\n    -height 1066\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t-ap false\n\t\t\t\t\t(localizedPanelLabel(\"Persp View\")) \n\t\t\t\t\t\"modelPanel\"\n"
-		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|Apple1:camera1\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 859\\n    -height 1066\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
-		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Persp View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|Apple1:camera1\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 0\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 859\\n    -height 1066\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"$panelName = `modelPanel -unParent -l (localizedPanelLabel(\\\"Front View\\\")) -mbv $menusOkayInPanels `;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|persp\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1723\\n    -height 1066\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
+		+ "\t\t\t\t\t\"modelPanel -edit -l (localizedPanelLabel(\\\"Front View\\\")) -mbv $menusOkayInPanels  $panelName;\\n$editorName = $panelName;\\nmodelEditor -e \\n    -camera \\\"|persp\\\" \\n    -useInteractiveMode 0\\n    -displayLights \\\"default\\\" \\n    -displayAppearance \\\"smoothShaded\\\" \\n    -activeOnly 0\\n    -ignorePanZoom 0\\n    -wireframeOnShaded 1\\n    -headsUpDisplay 1\\n    -holdOuts 1\\n    -selectionHiliteDisplay 1\\n    -useDefaultMaterial 0\\n    -bufferMode \\\"double\\\" \\n    -twoSidedLighting 0\\n    -backfaceCulling 0\\n    -xray 0\\n    -jointXray 0\\n    -activeComponentsXray 0\\n    -displayTextures 1\\n    -smoothWireframe 0\\n    -lineWidth 1\\n    -textureAnisotropic 0\\n    -textureHilight 1\\n    -textureSampling 2\\n    -textureDisplay \\\"modulate\\\" \\n    -textureMaxSize 32768\\n    -fogging 0\\n    -fogSource \\\"fragment\\\" \\n    -fogMode \\\"linear\\\" \\n    -fogStart 0\\n    -fogEnd 100\\n    -fogDensity 0.1\\n    -fogColor 0.5 0.5 0.5 1 \\n    -depthOfFieldPreview 1\\n    -maxConstantTransparency 1\\n    -rendererName \\\"vp2Renderer\\\" \\n    -objectFilterShowInHUD 1\\n    -isFiltered 0\\n    -colorResolution 256 256 \\n    -bumpResolution 512 512 \\n    -textureCompression 0\\n    -transparencyAlgorithm \\\"frontAndBackCull\\\" \\n    -transpInShadows 0\\n    -cullingOverride \\\"none\\\" \\n    -lowQualityLighting 0\\n    -maximumNumHardwareLights 1\\n    -occlusionCulling 0\\n    -shadingModel 0\\n    -useBaseRenderer 0\\n    -useReducedRenderer 0\\n    -smallObjectCulling 0\\n    -smallObjectThreshold -1 \\n    -interactiveDisableShadows 0\\n    -interactiveBackFaceCull 0\\n    -sortTransparent 1\\n    -controllers 1\\n    -nurbsCurves 1\\n    -nurbsSurfaces 1\\n    -polymeshes 1\\n    -subdivSurfaces 1\\n    -planes 1\\n    -lights 1\\n    -cameras 1\\n    -controlVertices 1\\n    -hulls 1\\n    -grid 1\\n    -imagePlane 1\\n    -joints 1\\n    -ikHandles 1\\n    -deformers 1\\n    -dynamics 1\\n    -particleInstancers 1\\n    -fluids 1\\n    -hairSystems 1\\n    -follicles 1\\n    -nCloths 1\\n    -nParticles 1\\n    -nRigids 1\\n    -dynamicConstraints 1\\n    -locators 1\\n    -manipulators 1\\n    -pluginShapes 1\\n    -dimensions 1\\n    -handles 1\\n    -pivots 1\\n    -textures 1\\n    -strokes 1\\n    -motionTrails 1\\n    -clipGhosts 1\\n    -bluePencil 1\\n    -greasePencils 0\\n    -excludeObjectPreset \\\"All\\\" \\n    -shadows 0\\n    -captureSequenceNumber -1\\n    -width 1723\\n    -height 1066\\n    -sceneRenderFilter 0\\n    $editorName;\\nmodelEditor -e -viewSelected 0 $editorName;\\nmodelEditor -e \\n    -pluginObjects \\\"gpuCacheDisplayFilter\\\" 1 \\n    -pluginObjects \\\"mayaUsdProxyShapeBaseDisplayFilter\\\" 1 \\n    $editorName\"\n"
 		+ "\t\t\t\t$configName;\n\n            setNamedPanelLayout (localizedPanelLabel(\"Current Layout\"));\n        }\n\n        panelHistory -e -clear mainPanelHistory;\n        sceneUIReplacement -clear;\n\t}\n\n\ngrid -spacing 5 -size 12 -divisions 5 -displayAxes yes -displayGridLines yes -displayDivisionLines yes -displayPerspectiveLabels no -displayOrthographicLabels no -displayAxesBold yes -perspectiveLabelPosition axis -orthographicLabelPosition edge;\nviewManip -drawCompass 0 -compassAngle 0 -frontParameters \"\" -homeParameters \"\" -selectionLockParameters \"\";\n}\n");
 	setAttr ".st" 3;
 createNode script -n "sceneConfigurationScriptNode";
@@ -23164,7 +23161,7 @@ createNode reference -n "Desk_w_DrawersRN1";
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"Desk_w_DrawersRN1"
 		"Desk_w_DrawersRN1" 0
-		"Desk_w_DrawersRN1" 543
+		"Desk_w_DrawersRN1" 23
 		0 "|Desk_w_DrawersRN1fosterParent1|Desk_w_Drawers1:polySurfaceShape1" "|Desk_w_Drawers1:Main_Desk1" 
 		"-s -r "
 		2 "|Desk_w_Drawers1:Main_Desk1" "translate" " -type \"double3\" 0 0 0"
@@ -23181,1054 +23178,18 @@ createNode reference -n "Desk_w_DrawersRN1";
 		" -type \"string\" \"map1\""
 		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts" " -s 524"
 		
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[0]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[1]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[2]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[3]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[4]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[5]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[6]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[7]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[8]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[9]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[10]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[11]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[12]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[13]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[14]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[15]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[16]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[17]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[18]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[19]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[20]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[21]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[22]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[23]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[24]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[25]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[26]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[27]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[28]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[29]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[30]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[31]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[32]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[33]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[34]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[35]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[36]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[37]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[38]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[39]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[40]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[41]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[42]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[43]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[44]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[45]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[46]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[47]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[48]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[49]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[50]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[51]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[52]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[53]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[54]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[55]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[56]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[57]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[58]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[59]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[60]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[61]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[62]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[63]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[64]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[65]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[66]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[67]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[68]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[69]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[70]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[71]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[72]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[73]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[74]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[75]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[76]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[77]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[78]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[79]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[80]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[81]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[82]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[83]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[84]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[85]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[86]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[87]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[88]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[89]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[90]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[91]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[92]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[93]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[94]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[95]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[96]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[97]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[98]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[99]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[100]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[101]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[102]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[103]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[104]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[105]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[106]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[107]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[108]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[109]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[110]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[111]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[112]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[113]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[114]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[115]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[116]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[117]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[118]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[119]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[120]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[121]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[122]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[123]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[124]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[125]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[126]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[127]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[128]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[129]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[130]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[131]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[132]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[133]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[134]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[135]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[136]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[137]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[138]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[139]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[140]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[141]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[142]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[143]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[144]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[145]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[146]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[147]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[148]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[149]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[150]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[151]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[152]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[153]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[154]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[155]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[156]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[157]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[158]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[159]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[160]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[161]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[162]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[163]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[164]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[165]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[166]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[167]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[168]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[169]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[170]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[171]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[172]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[173]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[174]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[175]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[176]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[177]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[178]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[179]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[180]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[181]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[182]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[183]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[184]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[185]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[186]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[187]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[188]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[189]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[190]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[191]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[192]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[193]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[194]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[195]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[196]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[197]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[198]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[199]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[200]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[201]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[202]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[203]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[204]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[205]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[206]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[207]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[208]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[209]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[210]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[211]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[212]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[213]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[214]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[215]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[216]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[217]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[218]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[219]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[220]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[221]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[222]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[223]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[224]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[225]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[226]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[227]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[228]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[229]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[230]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[231]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[232]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[233]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[234]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[235]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[236]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[237]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[238]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[239]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[240]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[241]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[242]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[243]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[244]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[245]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[246]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[247]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[248]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[249]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[250]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[251]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[252]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[253]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[254]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[255]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[256]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[257]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[258]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[259]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[260]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[261]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[262]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[263]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[264]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[265]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[266]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[267]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[268]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[269]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[270]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[271]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[272]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[273]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[274]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[275]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[276]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[277]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[278]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[279]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[280]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[281]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[282]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[283]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[284]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[285]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[286]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[287]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[288]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[289]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[290]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[291]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[292]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[293]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[294]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[295]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[296]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[297]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[298]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[299]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[300]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[301]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[302]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[303]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[304]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[305]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[306]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[307]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[308]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[309]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[310]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[311]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[312]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[313]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[314]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[315]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[316]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[317]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[318]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[319]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[320]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[321]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[322]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[323]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[324]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[325]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[326]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[327]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[328]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[329]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[330]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[331]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[332]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[333]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[334]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[335]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[336]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[337]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[338]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[339]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[340]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[341]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[342]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[343]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[344]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[345]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[346]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[347]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[348]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[349]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[350]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[351]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[352]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[353]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[354]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[355]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[356]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[357]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[358]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[359]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[360]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[361]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[362]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[363]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[364]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[365]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[366]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[367]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[368]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[369]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[370]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[371]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[372]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[373]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[374]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[375]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[376]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[377]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[378]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[379]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[380]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[381]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[382]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[383]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[384]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[385]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[386]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[387]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[388]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[389]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[390]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[391]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[392]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[393]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[394]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[395]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[396]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[397]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[398]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[399]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[400]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[401]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[402]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[403]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[404]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[405]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[406]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[407]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[408]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[409]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[410]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[411]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[412]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[413]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[414]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[415]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[416]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[417]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[418]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[419]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[420]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[421]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[422]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[423]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[424]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[425]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[426]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[427]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[428]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[429]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[430]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[431]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[432]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[433]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[434]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[435]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[436]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[437]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[438]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[439]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[440]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[441]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[442]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[443]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[444]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[445]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[446]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[447]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[448]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[449]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[450]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[451]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[452]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[453]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[454]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[455]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[456]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[457]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[458]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[459]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[460]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[461]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[462]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[463]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[464]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[465]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[466]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[467]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[468]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[469]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[470]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[471]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[472]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[473]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[474]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[475]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[476]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[477]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[478]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[479]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[480]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[481]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[482]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[483]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[484]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[485]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[486]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[487]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[488]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[489]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[490]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[491]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[492]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[493]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[494]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[495]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[496]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[497]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[498]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[499]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[500]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[501]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[502]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[503]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[504]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[505]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[506]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[507]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[508]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[509]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[510]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[511]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[512]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[513]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[514]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[515]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[516]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[517]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[518]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[519]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[520]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[521]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[522]" 
-		" -type \"float3\" 0 0 0"
-		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pnts[523]" 
-		" -type \"float3\" 0 0 0"
+		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pt[0:165]" 
+		" -type \"float3\" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+		
+		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pt[166:331]" 
+		" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+		
+		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pt[332:497]" 
+		" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+		
+		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "pt[498:523]" 
+		" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+		
 		2 "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape" "displayFacesWithGroupId" 
 		" 102"
 		3 ":initialShadingGroup.memberWireframeColor" "|Desk_w_Drawers1:Main_Desk1|Desk_w_Drawers1:Main_Desk1Shape.instObjGroups.objectGroups[0].objectGrpColor" 
@@ -24278,8 +23239,6 @@ createNode reference -n "Cat_BookshelfRN";
 		" -type \"string\" \"map1\""
 		2 "|Cat_Bookshelf:Main_Bookshelf1|Cat_Bookshelf:Main_Bookshelf1Shape" "displayFacesWithGroupId" 
 		" 104"
-		3 "Cat_Bookshelf:groupId15.message" ":initialShadingGroup.groupNodes" "-na"
-		
 		3 ":initialShadingGroup.memberWireframeColor" "|Cat_Bookshelf:Main_Bookshelf1|Cat_Bookshelf:Main_Bookshelf1Shape.instObjGroups.objectGroups[0].objectGrpColor" 
 		""
 		3 "Cat_Bookshelf:groupId15.groupId" "|Cat_Bookshelf:Main_Bookshelf1|Cat_Bookshelf:Main_Bookshelf1Shape.instObjGroups.objectGroups[0].objectGroupId" 
@@ -24290,6 +23249,8 @@ createNode reference -n "Cat_BookshelfRN";
 		""
 		3 "|Cat_Bookshelf:Main_Bookshelf1|Cat_Bookshelf:Main_Bookshelf1Shape.compInstObjGroups.compObjectGroups[0]" 
 		":initialShadingGroup.dagSetMembers" "-na"
+		3 "Cat_Bookshelf:groupId15.message" ":initialShadingGroup.groupNodes" "-na"
+		
 		5 3 "Cat_BookshelfRN" "|Cat_Bookshelf:Main_Bookshelf1|Cat_Bookshelf:Main_Bookshelf1Shape.instObjGroups" 
 		"Cat_BookshelfRN.placeHolderList[1]" ""
 		5 4 "Cat_BookshelfRN" "|Cat_Bookshelf:Main_Bookshelf1|Cat_Bookshelf:Main_Bookshelf1Shape.inMesh" 
@@ -24369,7 +23330,6 @@ createNode reference -n "MonitorRN";
 		
 		2 "|Monitor:Monitor1|Monitor:Monitor1Shape" "displayFacesWithGroupId" " 130"
 		
-		3 "Monitor:groupId7.message" ":initialShadingGroup.groupNodes" "-na"
 		3 ":initialShadingGroup.memberWireframeColor" "|Monitor:Monitor1|Monitor:Monitor1Shape.instObjGroups.objectGroups[0].objectGrpColor" 
 		""
 		3 "Monitor:groupId7.groupId" "|Monitor:Monitor1|Monitor:Monitor1Shape.instObjGroups.objectGroups[0].objectGroupId" 
@@ -24380,6 +23340,7 @@ createNode reference -n "MonitorRN";
 		""
 		3 "|Monitor:Monitor1|Monitor:Monitor1Shape.compInstObjGroups.compObjectGroups[0]" 
 		":initialShadingGroup.dagSetMembers" "-na"
+		3 "Monitor:groupId7.message" ":initialShadingGroup.groupNodes" "-na"
 		5 3 "MonitorRN" "|Monitor:Monitor1|Monitor:Monitor1Shape.instObjGroups" 
 		"MonitorRN.placeHolderList[1]" ""
 		5 4 "MonitorRN" "|Monitor:Monitor1|Monitor:Monitor1Shape.inMesh" "MonitorRN.placeHolderList[2]" 
@@ -24456,6 +23417,7 @@ createNode reference -n "MouseRN";
 		2 "|Mouse:Mouse1|Mouse:Mouse1Shape" "currentUVSet" " -type \"string\" \"map1\""
 		
 		2 "|Mouse:Mouse1|Mouse:Mouse1Shape" "displayFacesWithGroupId" " 112"
+		3 "Mouse:groupId7.message" ":initialShadingGroup.groupNodes" "-na"
 		3 ":initialShadingGroup.memberWireframeColor" "|Mouse:Mouse1|Mouse:Mouse1Shape.instObjGroups.objectGroups[0].objectGrpColor" 
 		""
 		3 "Mouse:groupId7.groupId" "|Mouse:Mouse1|Mouse:Mouse1Shape.instObjGroups.objectGroups[0].objectGroupId" 
@@ -24466,7 +23428,6 @@ createNode reference -n "MouseRN";
 		""
 		3 "|Mouse:Mouse1|Mouse:Mouse1Shape.compInstObjGroups.compObjectGroups[0]" 
 		":initialShadingGroup.dagSetMembers" "-na"
-		3 "Mouse:groupId7.message" ":initialShadingGroup.groupNodes" "-na"
 		5 3 "MouseRN" "|Mouse:Mouse1|Mouse:Mouse1Shape.instObjGroups" "MouseRN.placeHolderList[1]" 
 		""
 		5 4 "MouseRN" "|Mouse:Mouse1|Mouse:Mouse1Shape.uvSet[0].uvSetTweakLocation" 
@@ -24502,7 +23463,6 @@ createNode reference -n "Desk_LampRN";
 		
 		2 "|Desk_Lamp:Desk_Lamp|Desk_Lamp:Desk_LampShape" "displayFacesWithGroupId" 
 		" 114"
-		3 "Desk_Lamp:groupId11.message" ":initialShadingGroup.groupNodes" "-na"
 		3 ":initialShadingGroup.memberWireframeColor" "|Desk_Lamp:Desk_Lamp|Desk_Lamp:Desk_LampShape.instObjGroups.objectGroups[0].objectGrpColor" 
 		""
 		3 "Desk_Lamp:groupId11.groupId" "|Desk_Lamp:Desk_Lamp|Desk_Lamp:Desk_LampShape.instObjGroups.objectGroups[0].objectGroupId" 
@@ -24513,6 +23473,7 @@ createNode reference -n "Desk_LampRN";
 		""
 		3 "|Desk_Lamp:Desk_Lamp|Desk_Lamp:Desk_LampShape.compInstObjGroups.compObjectGroups[0]" 
 		":initialShadingGroup.dagSetMembers" "-na"
+		3 "Desk_Lamp:groupId11.message" ":initialShadingGroup.groupNodes" "-na"
 		5 3 "Desk_LampRN" "|Desk_Lamp:Desk_Lamp|Desk_Lamp:Desk_LampShape.instObjGroups" 
 		"Desk_LampRN.placeHolderList[1]" ""
 		5 4 "Desk_LampRN" "|Desk_Lamp:Desk_Lamp|Desk_Lamp:Desk_LampShape.inMesh" 
@@ -24523,11 +23484,12 @@ createNode reference -n "Desk_LampRN";
 lockNode -l 1 ;
 createNode reference -n "Fruit_BowlRN";
 	rename -uid "14C350F5-403A-DDDD-3AD9-B593DDA58795";
-	setAttr -s 4 ".phl";
+	setAttr -s 5 ".phl";
 	setAttr ".phl[1]" 0;
 	setAttr ".phl[2]" 0;
 	setAttr ".phl[3]" 0;
 	setAttr ".phl[4]" 0;
+	setAttr ".phl[5]" 0;
 	setAttr ".ed" -type "dataReferenceEdits" 
 		"Fruit_BowlRN"
 		"Fruit_BowlRN" 0
@@ -24542,18 +23504,19 @@ createNode reference -n "Fruit_BowlRN";
 		" -type \"string\" \"map1\""
 		2 "|Fruit_Bowl:Fruit_Bowl|Fruit_Bowl:Fruit_BowlShape" "currentUVSet" " -type \"string\" \"map1\""
 		
-		3 "Fruit_Bowl:polyNormal1.output" "|Fruit_Bowl:Fruit_Bowl|Fruit_Bowl:Fruit_BowlShape.inMesh" 
-		""
-		3 "|Fruit_Bowl:Fruit_Bowl|Fruit_Bowl:Fruit_BowlShape.instObjGroups" ":initialShadingGroup.dagSetMembers" 
+		3 "|Fruit_Bowl:Fruit_Bowl|Fruit_Bowl:Fruit_BowlShape.instObjGroups" "Fruit_Bowl:DarkWoodSG.dagSetMembers" 
 		"-na"
+		3 "Fruit_Bowl:polyAutoProj1.output" "|Fruit_Bowl:Fruit_Bowl|Fruit_Bowl:Fruit_BowlShape.inMesh" 
+		""
 		5 4 "Fruit_BowlRN" "|Fruit_Bowl:Fruit_Bowl|Fruit_Bowl:Fruit_BowlShape.inMesh" 
 		"Fruit_BowlRN.placeHolderList[1]" ""
 		5 3 "Fruit_BowlRN" "|Fruit_Bowl:Fruit_Bowl|Fruit_Bowl:Fruit_BowlShape.worldMatrix" 
 		"Fruit_BowlRN.placeHolderList[2]" ""
-		5 3 "Fruit_BowlRN" "|Fruit_Bowl:Fruit_Bowl|Fruit_Bowl:Fruit_BowlShape.instObjGroups" 
-		"Fruit_BowlRN.placeHolderList[3]" ":initialShadingGroup.dsm"
-		5 3 "Fruit_BowlRN" "Fruit_Bowl:polyNormal1.output" "Fruit_BowlRN.placeHolderList[4]" 
-		"Fruit_Bowl:Fruit_BowlShape.i";
+		5 3 "Fruit_BowlRN" "Fruit_Bowl:polyAutoProj1.output" "Fruit_BowlRN.placeHolderList[3]" 
+		"Fruit_Bowl:Fruit_BowlShape.i"
+		5 0 "Fruit_BowlRN" "|Fruit_Bowl:Fruit_Bowl|Fruit_Bowl:Fruit_BowlShape.instObjGroups" 
+		"Fruit_Bowl:DarkWoodSG.dagSetMembers" "Fruit_BowlRN.placeHolderList[4]" "Fruit_BowlRN.placeHolderList[5]" 
+		"Fruit_Bowl:DarkWoodSG.dsm";
 	setAttr ".ptag" -type "string" "";
 lockNode -l 1 ;
 createNode reference -n "AppleRN";
@@ -24583,6 +23546,7 @@ createNode reference -n "AppleRN";
 		2 "|Apple:Apple1|Apple:Apple1Shape" "currentUVSet" " -type \"string\" \"map1\""
 		
 		2 "|Apple:Apple1|Apple:Apple1Shape" "displayFacesWithGroupId" " 116"
+		3 "Apple:groupId7.message" ":initialShadingGroup.groupNodes" "-na"
 		3 ":initialShadingGroup.memberWireframeColor" "|Apple:Apple1|Apple:Apple1Shape.instObjGroups.objectGroups[0].objectGrpColor" 
 		""
 		3 "Apple:groupId7.groupId" "|Apple:Apple1|Apple:Apple1Shape.instObjGroups.objectGroups[0].objectGroupId" 
@@ -24593,7 +23557,6 @@ createNode reference -n "AppleRN";
 		""
 		3 "|Apple:Apple1|Apple:Apple1Shape.compInstObjGroups.compObjectGroups[0]" 
 		":initialShadingGroup.dagSetMembers" "-na"
-		3 "Apple:groupId7.message" ":initialShadingGroup.groupNodes" "-na"
 		5 3 "AppleRN" "|Apple:Apple1|Apple:Apple1Shape.instObjGroups" "AppleRN.placeHolderList[1]" 
 		""
 		5 4 "AppleRN" "|Apple:Apple1|Apple:Apple1Shape.inMesh" "AppleRN.placeHolderList[2]" 
@@ -27498,18 +26461,6 @@ createNode aiImagerDenoiserOidn -s -n "defaultArnoldDenoiser";
 createNode MaterialXSurfaceShader -n "Apple1:Standard_Surface6";
 	rename -uid "7E87A155-4C00-DC48-27D2-46AF9A53ACBD";
 	setAttr ".up" -type "string" "|materialXStack1|materialXStackShape1,%document14%Standard_Surface1";
-createNode MaterialXSurfaceShader -n "Apple1:Standard_Surface2";
-	rename -uid "9FE6152B-4881-5B43-6937-1E80ED54D089";
-	setAttr ".up" -type "string" "|materialXStack1|materialXStackShape1,%document10%Standard_Surface1";
-createNode MaterialXSurfaceShader -n "Apple1:Standard_Surface1";
-	rename -uid "45E4306B-4102-8E8D-AF05-34AF1FE0F09B";
-	setAttr ".up" -type "string" "|materialXStack1|materialXStackShape1,%document9%Standard_Surface1";
-createNode MaterialXSurfaceShader -n "Apple1:Standard_Surface3";
-	rename -uid "23AFF48B-439C-6FCB-FAF2-66AD73259C50";
-	setAttr ".up" -type "string" "|materialXStack1|materialXStackShape1,%document11%Standard_Surface1";
-createNode MaterialXSurfaceShader -n "Standard_Surface6";
-	rename -uid "9C8A042B-4656-CAA9-9998-E581A1020B2C";
-	setAttr ".up" -type "string" "|materialXStack1|materialXStackShape1,%document8%Standard_Surface1";
 createNode polyTweak -n "polyTweak1";
 	rename -uid "EA5FC9DA-40B6-6E9D-621B-1EA45D36042E";
 	setAttr ".uopa" yes;
@@ -27717,6 +26668,11 @@ createNode transformGeometry -n "transformGeometry2";
 	rename -uid "2A30F704-4C84-8815-83A8-B9AA012F510E";
 	setAttr ".txf" -type "matrix" 0.76627146094276255 0 0 0 0 0.76627146094276255 0 0
 		 0 0 0.76627146094276255 0 -0.52081693814864805 0 -3.6069759381823658 1;
+createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
+	rename -uid "E71CF5C0-41B6-C5F3-18AA-FF9714890BC8";
+	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
+	setAttr ".tgi[0].vl" -type "double2" -44.047617297323995 -570.23807257887017 ;
+	setAttr ".tgi[0].vh" -type "double2" 604.76188073082676 44.047617297323995 ;
 select -ne :time1;
 	setAttr ".o" 1;
 	setAttr ".unw" 1;
@@ -27728,16 +26684,18 @@ select -ne :hardwareRenderingGlobals;
 	setAttr ".fprt" yes;
 	setAttr ".rtfm" 1;
 select -ne :renderPartition;
-	setAttr -s 23 ".st";
+	setAttr -s 24 ".st";
 select -ne :renderGlobalsList1;
 select -ne :defaultShaderList1;
-	setAttr -s 27 ".s";
+	setAttr -s 24 ".s";
 select -ne :postProcessList1;
 	setAttr -s 2 ".p";
+select -ne :defaultRenderUtilityList1;
 select -ne :defaultRenderingList1;
 	setAttr -s 15 ".r";
 select -ne :lightList1;
 	setAttr -s 4 ".l";
+select -ne :defaultTextureList1;
 select -ne :standardSurface1;
 	setAttr ".bc" -type "float3" 0.40000001 0.40000001 0.40000001 ;
 	setAttr ".sr" 0.5;
@@ -27773,8 +26731,6 @@ select -ne :defaultColorMgtGlobals;
 select -ne :hardwareRenderGlobals;
 	setAttr ".ctrs" 256;
 	setAttr ".btrs" 512;
-select -ne :ikSystem;
-	setAttr -s 4 ".sol";
 connectAttr "Desk_w_DrawersRN1.phl[1]" "Apple1:Standard_Surface4SG.dsm" -na;
 connectAttr "transformGeometry2.og" "Desk_w_DrawersRN1.phl[2]";
 connectAttr "Desk_w_DrawersRN1.phl[3]" "Apple1:polyAutoProj3.mp";
@@ -27799,8 +26755,8 @@ connectAttr "polyAutoProj10.out" "Desk_LampRN.phl[2]";
 connectAttr "Desk_LampRN.phl[3]" "polyAutoProj10.mp";
 connectAttr "polyAutoProj13.out" "Fruit_BowlRN.phl[1]";
 connectAttr "Fruit_BowlRN.phl[2]" "polyAutoProj13.mp";
-connectAttr "Fruit_BowlRN.phl[3]" "Standard_Surface6SG.dsm" -na;
-connectAttr "Fruit_BowlRN.phl[4]" "transformGeometry1.ig";
+connectAttr "Fruit_BowlRN.phl[3]" "transformGeometry1.ig";
+connectAttr "Fruit_BowlRN.phl[4]" "Fruit_BowlRN.phl[5]";
 connectAttr "AppleRN.phl[1]" "Apple1:Standard_Surface2SG.dsm" -na;
 connectAttr "Apple1:polyAutoProj1.out" "AppleRN.phl[2]";
 connectAttr "AppleRN.phl[3]" "Apple1:polyAutoProj1.mp";
@@ -27823,8 +26779,8 @@ connectAttr ":initialShadingGroup.mwc" "Cat_Tower_1RN1.phl[3]";
 connectAttr "Cat_Tower_1RN1.phl[4]" "polySeparate1.ip";
 connectAttr "polyTweakUV1.uvtk[0]" "Cat_Tower_1RN1.phl[5]";
 connectAttr "polyAutoProj7.out" "Cat_Tower_1RN1.phl[6]";
-connectAttr "Cat_Tower_1RN1.phl[7]" "polyAutoProj1.mp";
-connectAttr "Cat_Tower_1RN1.phl[8]" "polyAutoProj2.mp";
+connectAttr "Cat_Tower_1RN1.phl[7]" "polyAutoProj2.mp";
+connectAttr "Cat_Tower_1RN1.phl[8]" "polyAutoProj1.mp";
 connectAttr "Cat_Tower_1RN1.phl[9]" "polyAutoProj3.mp";
 connectAttr "Cat_Tower_1RN1.phl[10]" "polyAutoProj4.mp";
 connectAttr "Cat_Tower_1RN1.phl[11]" "polyAutoProj5.mp";
@@ -27955,26 +26911,14 @@ connectAttr "Standard_Surface5SG.msg" "materialInfo7.sg";
 connectAttr "Standard_Surface5.msg" "materialInfo7.m";
 connectAttr "Standard_Surface5.msg" "materialInfo7.t" -na;
 connectAttr "transformGeometry1.og" "polyAutoProj13.ip";
-connectAttr "Standard_Surface6.oc" "Standard_Surface6SG.ss";
 connectAttr "Standard_Surface6SG.msg" "materialInfo8.sg";
-connectAttr "Standard_Surface6.msg" "materialInfo8.m";
-connectAttr "Standard_Surface6.msg" "materialInfo8.t" -na;
 connectAttr "Apple1:polySurfaceShape1.o" "polySphProj1.ip";
 connectAttr "polySphProj1.out" "Apple1:polyTweakUV1.ip";
-connectAttr "Apple1:Standard_Surface1.oc" "Apple1:Standard_Surface1SG.ss";
 connectAttr "Apple1:Standard_Surface1SG.msg" "Apple1:materialInfo1.sg";
-connectAttr "Apple1:Standard_Surface1.msg" "Apple1:materialInfo1.m";
-connectAttr "Apple1:Standard_Surface1.msg" "Apple1:materialInfo1.t" -na;
 connectAttr "Apple:polySurfaceShape1.o" "Apple1:polyAutoProj1.ip";
-connectAttr "Apple1:Standard_Surface2.oc" "Apple1:Standard_Surface2SG.ss";
 connectAttr "Apple1:Standard_Surface2SG.msg" "Apple1:materialInfo2.sg";
-connectAttr "Apple1:Standard_Surface2.msg" "Apple1:materialInfo2.m";
-connectAttr "Apple1:Standard_Surface2.msg" "Apple1:materialInfo2.t" -na;
 connectAttr "Banana:polySurfaceShape1.o" "Apple1:polyAutoProj2.ip";
-connectAttr "Apple1:Standard_Surface3.oc" "Apple1:Standard_Surface3SG.ss";
 connectAttr "Apple1:Standard_Surface3SG.msg" "Apple1:materialInfo3.sg";
-connectAttr "Apple1:Standard_Surface3.msg" "Apple1:materialInfo3.m";
-connectAttr "Apple1:Standard_Surface3.msg" "Apple1:materialInfo3.t" -na;
 connectAttr "Desk_w_Drawers1:polySurfaceShape1.o" "Apple1:polyAutoProj3.ip";
 connectAttr "materialXStackShape1.sk" "Apple1:Standard_Surface4.sk";
 connectAttr "Apple1:Standard_Surface4.oc" "Apple1:Standard_Surface4SG.ss";
@@ -28047,10 +26991,6 @@ connectAttr ":defaultArnoldDisplayDriver.msg" ":defaultArnoldRenderOptions.drive
 connectAttr ":defaultArnoldFilter.msg" ":defaultArnoldRenderOptions.filt";
 connectAttr ":defaultArnoldDriver.msg" ":defaultArnoldRenderOptions.drvr";
 connectAttr "materialXStackShape1.sk" "Apple1:Standard_Surface6.sk";
-connectAttr "materialXStackShape1.sk" "Apple1:Standard_Surface2.sk";
-connectAttr "materialXStackShape1.sk" "Apple1:Standard_Surface1.sk";
-connectAttr "materialXStackShape1.sk" "Apple1:Standard_Surface3.sk";
-connectAttr "materialXStackShape1.sk" "Standard_Surface6.sk";
 connectAttr "Apple1:polyAutoProj3.out" "polyTweak1.ip";
 connectAttr "polyTweak1.out" "transformGeometry2.ig";
 connectAttr "Surface_Unlit1SG.pa" ":renderPartition.st" -na;
@@ -28081,10 +27021,6 @@ connectAttr "Standard_Surface2.msg" ":defaultShaderList1.s" -na;
 connectAttr "Standard_Surface3.msg" ":defaultShaderList1.s" -na;
 connectAttr "Standard_Surface4.msg" ":defaultShaderList1.s" -na;
 connectAttr "Standard_Surface5.msg" ":defaultShaderList1.s" -na;
-connectAttr "Standard_Surface6.msg" ":defaultShaderList1.s" -na;
-connectAttr "Apple1:Standard_Surface1.msg" ":defaultShaderList1.s" -na;
-connectAttr "Apple1:Standard_Surface2.msg" ":defaultShaderList1.s" -na;
-connectAttr "Apple1:Standard_Surface3.msg" ":defaultShaderList1.s" -na;
 connectAttr "Apple1:Standard_Surface4.msg" ":defaultShaderList1.s" -na;
 connectAttr "Apple1:Standard_Surface5.msg" ":defaultShaderList1.s" -na;
 connectAttr "Apple1:Standard_Surface6.msg" ":defaultShaderList1.s" -na;
