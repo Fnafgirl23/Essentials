@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Fruit Bowl.ma
-//Last modified: Fri, Dec 11, 2026 12:01:56 AM
+//Last modified: Fri, Dec 11, 2026 12:02:47 AM
 //Codeset: 1252
 requires maya "2027";
 requires "stereoCamera" "10.0";
@@ -13,7 +13,7 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "576313E7-49C4-1BDC-ED78-D9AD0D88821C";
+fileInfo "UUID" "7C9B8661-496E-060B-309E-76B19EBD3474";
 createNode transform -s -n "persp";
 	rename -uid "7F873DB9-4251-3DC5-77A9-A08F2AEF586D";
 	setAttr ".v" no;
@@ -1130,12 +1130,11 @@ createNode lambert -n "DarkWoodMaterial";
 createNode shadingEngine -n "DarkWoodSG";
 	rename -uid "144DDC5A-4F14-E0F6-2201-95BF7FFDEC92";
 	setAttr ".ihi" 0;
-	setAttr -s 2 ".dsm";
 	setAttr ".ro" yes;
 createNode materialInfo -n "materialInfo1";
 	rename -uid "983E6D82-4A13-A751-B465-9C8DFDD9BF72";
 createNode nodeGraphEditorInfo -n "hyperShadePrimaryNodeEditorSavedTabsInfo";
-	rename -uid "60BF927E-4AA1-978F-4DC4-D5AAFC042CC3";
+	rename -uid "3ABEBDFD-4891-9419-B633-2381F4B8ACC4";
 	setAttr ".tgi[0].tn" -type "string" "Untitled_1";
 	setAttr ".tgi[0].vl" -type "double2" -231.58888050481178 -650.52160141740853 ;
 	setAttr ".tgi[0].vh" -type "double2" 685.96631100307866 145.81528956099902 ;
